@@ -1,4 +1,5 @@
 # Contributors
+-[Raunak Kumar Rouniyar](https://github.com/Raunak-ds)
 - [Rodrigo Castro](https://github.com/rodrigoc-dev)
 - Ponapati Spandana
 - [jmoreno]
@@ -2291,6 +2292,7 @@ Merjen Amanmuradova
 - [Collins Kipkosgei - Kenya](https://github.com/KipCollo)
 - [Rodrigo Provoste](https://github.com/RgoPro)
 - [Anand G](https://github.com/anandgsaga)
+
 - [Lvyizhuo](https://lvyizhuo.github.io)
 - [dsk-dev-ai](https://github.com/dsk-dev-ai)
 - [Utkarsh Johari](https://github.com/utkarshjoharii21)
